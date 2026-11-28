@@ -49,10 +49,10 @@ lava_heating_tower.fixed_direction = false
 
 lava_heating_tower.result_inventory_size = 1
 
-local lava_pipe_pictures = assembler3pipepictures()
+local assembler3_fluid_box = data.raw["assembling-machine"]["assembling-machine-3"].fluid_boxes[1]
 
-lava_heating_tower.energy_source.fluid_box.pipe_covers = pipecoverspictures()
-lava_heating_tower.energy_source.fluid_box.pipe_picture = lava_pipe_pictures
+lava_heating_tower.energy_source.fluid_box.pipe_covers = table.deepcopy(assembler3_fluid_box.pipe_covers)
+lava_heating_tower.energy_source.fluid_box.pipe_picture = table.deepcopy(assembler3_fluid_box.pipe_picture)
 for _, conn in pairs(lava_heating_tower.energy_source.fluid_box.pipe_connections) do
     conn.secondary_draw_order = -10
 end
@@ -123,7 +123,7 @@ if data.raw.fluid["lava"] then
     {
       type = "recipe",
       name = "lhe-lava-sluicing",
-      category = "metallurgy",
+      categories = {"metallurgy"},
       enabled = false,
       energy_required = 4,
       ingredients = {{type = "fluid", name = "lava", amount = 500}},

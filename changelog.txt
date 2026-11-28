@@ -1,4 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.1.0
+Date: 2026-11-28
+  Changes:
+    - Updated for Factorio 2.1; base and Space Age 2.1.0 or later are now required.
+    - The lava sluicing recipe now sets categories instead of category, as Factorio 2.1 requires.
+    - The Filtered Lava Heating Tower now takes its pipe pictures and pipe covers from the assembling machine 3 prototype, because the functions it called before are not available in Factorio 2.1.
+---------------------------------------------------------------------------------------------------
 Version: 1.0.3
 Date: 2026-09-06
   Info:

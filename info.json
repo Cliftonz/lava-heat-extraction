@@ -1,14 +1,14 @@
 {
   "name": "lava-heat-extraction",
-  "version": "1.0.3",
-  "factorio_version": "2.0",
+  "version": "1.1.0",
+  "factorio_version": "2.1",
   "title": "Lava Heat Extraction",
   "author": "zacclifton",
   "license": "MIT",
   "description": "A fork of Vulcanus Lava Power by Orbital917 that adds lava sluicing. Sluicing filters raw lava in a foundry into burnable filtered lava plus stone. Everything is namespaced, so it can be enabled alongside the original mod.",
   "dependencies": [
-    "base >= 2.0.0",
-    "space-age >= 2.0.0",
+    "base >= 2.1.0",
+    "space-age >= 2.1.0",
     "? vulcanus-lava-power"
   ]
 }
